@@ -1,0 +1,38 @@
+# Smart Parking System 🚗
+
+## 📌 Abstract
+This project monitors parking spaces in real-time using sensors and smart technology. It helps drivers find empty slots quickly, saves time, reduces traffic, and lowers pollution.
+
+## 📌 Introduction
+This system uses sensors to detect whether a parking slot is empty or filled. The information is displayed to guide drivers.
+
+## 📌 Problem Statement
+Drivers face difficulty in finding parking slots, causing time waste, traffic congestion, and fuel loss.
+
+## 📌 Solution
+- Sensors detect empty/filled slots
+- Microcontroller processes data
+- LCD/display shows availability
+- Helps drivers park easily
+
+## 📌 Technologies Used
+- IR Sensor  
+- Arduino Nano  
+- Servo Motor  
+- LCD Display  
+- Breadboard  
+- Jumper Wires  
+- Resistors / Potentiometer  
+
+## 📌 Applications
+- Shopping malls  
+- Airports  
+- Hospitals  
+- Offices  
+- Universities  
+
+## 📌 Conclusion
+The system makes parking easy, reduces traffic, and improves efficiency using IoT.
+
+## 📌 References
+(Add your references here)
